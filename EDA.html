@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    #vis.vega-embed {
+      width: 100%;
+      display: flex;
+    }
+
+    #vis.vega-embed details,
+    #vis.vega-embed details summary {
+      position: relative;
+    }
+  </style>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega@5"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-lite@5.20.1"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-embed@6"></script>
+</head>
+<body>
+  <div id="vis"></div>
+  <script>
+    (function(vegaEmbed) {
+      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300}}, "hconcat": [{"data": {"name": "data-64b8c480b27cc2bb4bb5467c80be21d9"}, "mark": {"type": "bar"}, "encoding": {"color": {"field": "feature", "title": "Feature", "type": "nominal"}, "tooltip": [{"field": "feature", "title": "Feature", "type": "nominal"}, {"field": "coefficient", "title": "Coefficient", "type": "quantitative"}], "x": {"field": "coefficient", "title": "Coefficient Value", "type": "quantitative"}, "y": {"field": "feature", "sort": "-x", "title": "Feature", "type": "nominal"}}, "height": 300, "width": 600}, {"data": {"name": "data-dc2ce9f21fad8a567b591ef513648d51"}, "mark": {"type": "rect"}, "encoding": {"color": {"field": "Correlation", "scale": {"scheme": "inferno"}, "type": "quantitative"}, "tooltip": [{"field": "Feature1", "title": "Feature 1", "type": "nominal"}, {"field": "Feature2", "title": "Feature 2", "type": "nominal"}, {"field": "Correlation", "title": "Correlation", "type": "quantitative"}], "x": {"field": "Feature1", "title": "Feature 1", "type": "nominal"}, "y": {"field": "Feature2", "title": "Feature 2", "type": "nominal"}}, "height": 400, "title": "Feature Correlation Heatmap", "width": 400}], "$schema": "https://vega.github.io/schema/vega-lite/v5.20.1.json", "datasets": {"data-64b8c480b27cc2bb4bb5467c80be21d9": [{"feature": "Avg. Area Income", "coefficient": 21.65220576368252}, {"feature": "Avg. Area House Age", "coefficient": 164666.48072042663}, {"feature": "Avg. Area Number of Rooms", "coefficient": 119624.01223050355}, {"feature": "Avg. Area Number of Bedrooms", "coefficient": 2440.3776115485457}, {"feature": "Area Population", "coefficient": 15.270313430024343}], "data-dc2ce9f21fad8a567b591ef513648d51": [{"Feature1": "Avg. Area Income", "Feature2": "Avg. Area Income", "Correlation": 1.0}, {"Feature1": "Avg. Area House Age", "Feature2": "Avg. Area Income", "Correlation": -0.0020068264292114105}, {"Feature1": "Avg. Area Number of Rooms", "Feature2": "Avg. Area Income", "Correlation": -0.01103166028954074}, {"Feature1": "Avg. Area Number of Bedrooms", "Feature2": "Avg. Area Income", "Correlation": 0.01978822112133309}, {"Feature1": "Area Population", "Feature2": "Avg. Area Income", "Correlation": -0.01623373991583361}, {"Feature1": "Price", "Feature2": "Avg. Area Income", "Correlation": 0.6397337782571293}, {"Feature1": "Avg. Area Income", "Feature2": "Avg. Area House Age", "Correlation": -0.0020068264292114105}, {"Feature1": "Avg. Area House Age", "Feature2": "Avg. Area House Age", "Correlation": 1.0}, {"Feature1": "Avg. Area Number of Rooms", "Feature2": "Avg. Area House Age", "Correlation": -0.009428292242725924}, {"Feature1": "Avg. Area Number of Bedrooms", "Feature2": "Avg. Area House Age", "Correlation": 0.006148923350252449}, {"Feature1": "Area Population", "Feature2": "Avg. Area House Age", "Correlation": -0.018742761942493646}, {"Feature1": "Price", "Feature2": "Avg. Area House Age", "Correlation": 0.4525425371785788}, {"Feature1": "Avg. Area Income", "Feature2": "Avg. Area Number of Rooms", "Correlation": -0.01103166028954074}, {"Feature1": "Avg. Area House Age", "Feature2": "Avg. Area Number of Rooms", "Correlation": -0.009428292242725924}, {"Feature1": "Avg. Area Number of Rooms", "Feature2": "Avg. Area Number of Rooms", "Correlation": 1.0}, {"Feature1": "Avg. Area Number of Bedrooms", "Feature2": "Avg. Area Number of Rooms", "Correlation": 0.4626948596174626}, {"Feature1": "Area Population", "Feature2": "Avg. Area Number of Rooms", "Correlation": 0.0020399280306821394}, {"Feature1": "Price", "Feature2": "Avg. Area Number of Rooms", "Correlation": 0.3356644533593983}, {"Feature1": "Avg. Area Income", "Feature2": "Avg. Area Number of Bedrooms", "Correlation": 0.01978822112133309}, {"Feature1": "Avg. Area House Age", "Feature2": "Avg. Area Number of Bedrooms", "Correlation": 0.006148923350252449}, {"Feature1": "Avg. Area Number of Rooms", "Feature2": "Avg. Area Number of Bedrooms", "Correlation": 0.4626948596174626}, {"Feature1": "Avg. Area Number of Bedrooms", "Feature2": "Avg. Area Number of Bedrooms", "Correlation": 1.0}, {"Feature1": "Area Population", "Feature2": "Avg. Area Number of Bedrooms", "Correlation": -0.022167641869460426}, {"Feature1": "Price", "Feature2": "Avg. Area Number of Bedrooms", "Correlation": 0.1710710276560539}, {"Feature1": "Avg. Area Income", "Feature2": "Area Population", "Correlation": -0.01623373991583361}, {"Feature1": "Avg. Area House Age", "Feature2": "Area Population", "Correlation": -0.018742761942493646}, {"Feature1": "Avg. Area Number of Rooms", "Feature2": "Area Population", "Correlation": 0.0020399280306821394}, {"Feature1": "Avg. Area Number of Bedrooms", "Feature2": "Area Population", "Correlation": -0.022167641869460426}, {"Feature1": "Area Population", "Feature2": "Area Population", "Correlation": 1.0}, {"Feature1": "Price", "Feature2": "Area Population", "Correlation": 0.4085558793209308}, {"Feature1": "Avg. Area Income", "Feature2": "Price", "Correlation": 0.6397337782571293}, {"Feature1": "Avg. Area House Age", "Feature2": "Price", "Correlation": 0.4525425371785788}, {"Feature1": "Avg. Area Number of Rooms", "Feature2": "Price", "Correlation": 0.3356644533593983}, {"Feature1": "Avg. Area Number of Bedrooms", "Feature2": "Price", "Correlation": 0.1710710276560539}, {"Feature1": "Area Population", "Feature2": "Price", "Correlation": 0.4085558793209308}, {"Feature1": "Price", "Feature2": "Price", "Correlation": 1.0}]}};
+      var embedOpt = {"mode": "vega-lite"};
+
+      function showError(el, error){
+          el.innerHTML = ('<div style="color:red;">'
+                          + '<p>JavaScript Error: ' + error.message + '</p>'
+                          + "<p>This usually means there's a typo in your chart specification. "
+                          + "See the javascript console for the full traceback.</p>"
+                          + '</div>');
+          throw error;
+      }
+      const el = document.getElementById('vis');
+      vegaEmbed("#vis", spec, embedOpt)
+        .catch(error => showError(el, error));
+    })(vegaEmbed);
+
+  </script>
+</body>
+</html>
